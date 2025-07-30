@@ -1,4 +1,3 @@
-# Code Files
 ## ARMuseumApp.swift
 This is the main file used to launch the app. This small main file declares a variable ```buttonFunctions```, which is an instance of ```ButtonFunctions()```. Then, a new window is created using ```ContentView()```, and the variable ```buttonFunctions``` is passed through to act as a global variable in any further objects hosted by the ```ContentView()``` screen.
 ```swift
