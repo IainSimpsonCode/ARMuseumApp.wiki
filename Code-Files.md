@@ -99,7 +99,9 @@ HStack {
 ## ButtonFunctions.swift
 The `ButtonFunctions` class is a core controller for user interaction in the AR Museum app. It is marked as an `ObservableObject` so it can be passed down and observed by SwiftUI views, triggering UI updates when any `@Published` property changes.
 
-This class acts as a centralized handler for all button-related functions and session logic, including adding panels, capturing images, toggling modes, and starting/stopping AR sessions. It holds references to the `ARSCNView`, the active `ARPanelController`, and the current `ShadowPanel` (used when moving a panel).
+This class acts as a centralized handler for all button-related functions and session logic, including adding panels, capturing images, toggling modes, and starting/stopping AR sessions. It holds references to the `ARSCNView` , the active `ARPanelController`, and the current `ShadowPanel` (used when moving a panel).
+
+#### `ARSCNView`
 
 ### Properties
 ```swift
