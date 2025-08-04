@@ -101,7 +101,13 @@ The `ButtonFunctions` class is a core controller for user interaction in the AR 
 
 This class acts as a centralized handler for all button-related functions and session logic, including adding panels, capturing images, toggling modes, and starting/stopping AR sessions. It holds references to the `ARSCNView` , the active `ARPanelController`, and the current `ShadowPanel` (used when moving a panel).
 
-#### `ARSCNView`
+#### What is `ARSCNView`
+ARSCNView is a UIKit view provided by Apple’s ARKit framework. It combines AR (Augmented Reality) tracking with 3D rendering using SceneKit.
+
+- AR: It displays a live camera feed and tracks the device’s position/orientation in the real world.
+- SCNView: It renders 3D content (nodes, models, etc.) over the camera feed using SceneKit.
+
+arView: ARSCNView? is the main view where AR panels and other 3D objects are displayed and interacted with. It’s the core visual component for your AR experience.
 
 ### Properties
 ```swift
