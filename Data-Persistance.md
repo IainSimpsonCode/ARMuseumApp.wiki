@@ -4,6 +4,7 @@ Currently, all key data is hardcoded into the source files. This includes all th
 This means that the app functions well in a demo environment, but cannot be scaled or changed without increased difficulty and time, and without having multiple versions of source code deployed at a time, each with different panels and descriptions hardcoded.
 
 ## Static Data
+Below are all instances in the current app where static data is used, rather than getting data from a database or suitably documented constants.
 ### ButtonFunctions.swift
 - `startSession()`: poster names and the panels within `panelController` they link to are all hardcoded
 ### ImageDetection.swift
