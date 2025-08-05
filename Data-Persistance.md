@@ -3,6 +3,16 @@ Currently, all key data is hardcoded into the source files. This includes all th
 
 This means that the app functions well in a demo environment, but cannot be scaled or changed without increased difficulty and time, and without having multiple versions of source code deployed at a time, each with different panels and descriptions hardcoded.
 
+## Static Data
+### ButtonFunctions.swift
+- `startSession()`: poster names and the panels within `panelController` they link to are all hardcoded
+### ImageDetection.swift
+- `var rooms`: room names are hardcoded into a list
+### PanelCreationView.swift
+- `let exhibits`: sample/test exhibits are hardcoded in a list
+### TutorialPages.swift
+- `var body`: text to display on the tutorial is hardcoded/used as magic numbers. At minimum should be stored in a constant variable
+
 # Data Plan
 The plan for development is to have all data stored on a cloud database, that can be easily accessed and modified. This will allow for new panels to be added easily, existing panels to be changed, and can allow us to have the same source code access different information from the cloud based on the location it is operating in. 
 
